@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy New Year Prachi 💖</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Poppins&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg,#ffe6f0,#f3e8ff);
+  color: #5a2a55;
+  text-align: center;
+}
+
+.section {
+  padding: 40px 20px;
+}
+
+/* ENVELOPE */
+.envelope-wrapper {
+  position: relative;
+  width: 240px;
+  height: 170px;
+  margin: auto;
+  cursor: pointer;
+}
+
+.envelope {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 140px;
+  background: #ffb6c1;
+  border-radius: 12px;
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+.envelope::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-left: 120px solid transparent;
+  border-right: 120px solid transparent;
+  border-top: 70px solid #ff9eb5;
+}
+
+/* LETTER */
+.letter {
+  width: 280px;
+  margin: 40px auto;
+  background: white;
+  padding: 22px;
+  border-radius: 14px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+  opacity: 0;
+  transform: translateY(120px);
+  transition: all 1.2s ease;
+}
+
+.show-letter .letter {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* SCROLL NOTE */
+.scroll-note {
+  font-size: 13px;
+  opacity: 0.7;
+  margin-top: 12px;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% {opacity: 0.4;}
+  50% {opacity: 0.8;}
+  100% {opacity: 0.4;}
+}
+
+/* PROMISE CARDS */
+.card-container {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 160px;
+  height: 130px;
+  background: #fff0f5;
+  border-radius: 14px;
+  padding: 15px;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  font-size: 14px;
+}
+
+/* HIDDEN SURPRISE */
+.hidden {
+  font-size: 32px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="section">
+  <h1>❤️ I love you Meetuuu ❤️</h1>
+  <p>Tap anywhere on the envelope ✉️</p>
+
+  <div class="envelope-wrapper" onclick="openEnvelope()">
+    <div class="envelope"></div>
+  </div>
+</div>
+
+<!-- LETTER -->
+<div class="letter" id="letter">
+  <h3>Hey Handsome 💕</h3>
+  <p>
+   Hey Darling 💞
+  I love you sooooooo much. You are the most sweetest thing that has happened to me this year on the date of 15th November 2025✨. You are the most precious person to me and I will do anything for you.You have no idea how positively you have impacted my life.  Yes I know that we fight a lot but just one kiss is enough to forget whatever fight we have had💋.
+  Afterall, fights vagar ni relationship su kamni right? I know that you love irritating me and making me angry and honestly, i enjoy that too.
+  </p>
+  <p>
+    I love how you put me first, I love how you cannot see me crying, I love how you love me when i am crying , i love how u control your anger for me, i love how u get jealous for me,I love everything about you.How can someone not fall in love with u? 🥹❤️You are the first one to break all my boundaries and get to a part of me that no one else has ever been.
+    I know i am hard to love and i do not express it easily but believe me, 
+    I love u more than you think and i am ready to sacrifice everything for you.
+    Mataji na asshirvad thi i met you in most unexpected and beautiful way and i want to make it forever with you😘.
+    SO MY LOVE, WIll YOU BE MY FOREVER? 
+    
+  </p>
+  <p><strong>ONLY YOURS-YOUR SEXY WIFE 💓</strong></p>
+
+  <div class="scroll-note">scroll to continue ✨</div>
+</div>
+
+<div class="section">
+  <h2>📜 Our Future Dreams</h2>
+  <p> 1.Forever Happy family and Happy life💐 </p>
+  <p>2. kids (girl and boy)👨‍👩‍👧‍👦</p>
+  <p>3.Get happily married💍</p>
+</div>
+
+<div class="section">
+  <h2>💖 Promise Cards</h2>
+  <div class="card-container">
+    <div class="card" onclick="this.innerText='I am always yours and only yours. NO CHEATING 💏'">Tap Me</div>
+    <div class="card" onclick="this.innerText='If you are the provider, ill be the multiplier😇'">Tap Me</div>
+    <div class="card" onclick="this.innerText='I will stand with you through everything. But NEVER give up my love💖'">Tap Me</div>
+  </div>
+</div>
+
+<div class="section">
+  <h2>🎁 One Last Surprise</h2>
+  <div class="hidden" onclick="alert(' I will love you with everything i have. Alwayss😘❤️')">
+    🎁
+  </div>
+  <div style="font-size:13px; opacity:0.7; margin-top:8px;">
+    click to open gift 🎁
+  </div>
+</div>
+
+<script>
+function openEnvelope() {
+  document.body.classList.add("show-letter");
+  document.getElementById("letter").scrollIntoView({ behavior: "smooth" });
+}
+</script>
+
+</body>
+</html>
